@@ -1,0 +1,3 @@
+# Binary & Number System Converter - Requirements
+# No external dependencies required! Uses only Python standard library.
+# Python 3.7+ recommended
